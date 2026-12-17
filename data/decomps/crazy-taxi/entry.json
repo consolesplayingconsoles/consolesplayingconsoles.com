@@ -1,0 +1,86 @@
+{
+  "title": "Crazy Taxi",
+  "repo": "consolesplayingconsoles/crazy-taxi-decomp",
+  "role": "authored",
+  "status": "Complete",
+  "tags": [
+    "Dreamcast"
+  ],
+  "badges": [
+    "Mod Sources"
+  ],
+  "lists": [
+    {
+      "title": "Example Mods",
+      "items": [
+        "Tux Racer: a course from [Extreme Tux Racer](https://sourceforge.net/projects/extremetuxracer/) in place of Arcade's city, with fares.",
+        "DOOM: E1M1 of Doom in place of Original's city, with fares.",
+        "PAC-MAN: the Pac-Man maze in place of Arcade's city. Pac-Man drives, the ghosts are the fares, there are three camera views (change with Y) and the tunnels wrap as in PAC-MAN.",
+        "[Walking Tour](../mods/walking-tour/): get out of the cab and walk, run and jump around Crazy Taxi's city, look around (hold L), take over traffic cars and trams, and hail a taxi, with no time limit."
+      ]
+    }
+  ],
+  "reels": [
+    {
+      "label": "Crazy Taxi Decompiled! Part 1",
+      "url": "https://www.instagram.com/reel/DexUUJZxsxl/",
+      "cover": "cover_ct1.jpg"
+    },
+    {
+      "label": "Crazy Taxi Decompiled! Part 2",
+      "url": "https://www.instagram.com/reel/DfCv8f5x_46/",
+      "cover": "cover_ct2.jpg"
+    },
+    {
+      "label": "Crazy Taxi Decompiled! Part 3",
+      "url": "https://www.instagram.com/reel/DfF62DVxLiG/",
+      "cover": "cover_ct3.jpg"
+    },
+    {
+      "label": "Crazy Taxi Decompiled! Part 4",
+      "url": "https://www.instagram.com/reel/DfRemPvRd4t/",
+      "cover": "cover_ct4.jpg"
+    },
+    {
+      "label": "Crazy Taxi Decompiled! Part 5",
+      "url": "https://www.instagram.com/reel/DfXQBXJxI0P/",
+      "cover": "cover_ct5.jpg"
+    },
+    {
+      "label": "Lost the Remote and Made a New One",
+      "url": "https://www.instagram.com/reel/DfmRFXWxy7w/",
+      "cover": "cover_remote.jpg"
+    },
+    {
+      "label": "Crazy Taxi Decompiled! Part 6",
+      "url": "https://www.instagram.com/reel/Dfy8q-7RTQ7/",
+      "cover": "cover_ct6.jpg"
+    },
+    {
+      "label": "Crazy Taxi Decompiled! Part 7",
+      "url": "https://www.instagram.com/reel/DgqTURYB_xl/",
+      "cover": "cover_ct7.jpg"
+    },
+    {
+      "label": "Crazy Taxi Decompiled! Part 8",
+      "url": "https://www.instagram.com/reel/Dgw6IQpRUIl/",
+      "cover": "cover_ct8.jpg"
+    },
+    {
+      "label": "Crazy Taxi Decompiled! Part 9",
+      "url": "https://www.instagram.com/reel/Dg22KSqxnXN/",
+      "cover": "cover_ct9.jpg"
+    },
+    {
+      "label": "Crazy Taxi Decompiled on Dreamcast and NAOMI Arcade. Which One Looks Better?",
+      "url": "https://www.youtube.com/shorts/i7tVCeNj6zQ"
+    }
+  ],
+  "links": [
+    {
+      "label": "Built With DC Decomp Kickoff",
+      "url": "../tools/dc-decomp-kickoff/"
+    }
+  ],
+  "columns": 4
+}

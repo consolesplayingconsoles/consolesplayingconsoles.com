@@ -1,0 +1,86 @@
+{
+  "title": "Walking Tour",
+  "game": "Crazy Taxi",
+  "console": "Sega Dreamcast",
+  "summary": "Get out of the cab and walk, run and jump around the city, take over any traffic car, cable car or train, and hail your taxi if you lost it, with no time limit.",
+  "features": [
+    "Step out of the cab and walk, run and jump.",
+    "Hail your taxi if you lost it.",
+    "Take over any traffic car.",
+    "Ride the cable cars in the Arcade city, and turn them on the turntable at the end of a line.",
+    "Drive the trains in the Original city.",
+    "Pick where you start: the usual place or one of five others in each city.",
+    "Turn the cabbie's and the customers' voices off: VOICES in the pause menu.",
+    "No time limit: a NO TIME LIMIT entry on the rules screen, next to 3, 5 and 10 minutes."
+  ],
+  "tables": [
+    {
+      "title": "Controls",
+      "head": [
+        "Button",
+        "On Foot",
+        "In a Car or Cable Car",
+        "In a Train"
+      ],
+      "rows": [
+        [
+          "Stick",
+          "Walk",
+          "Steer, turntable",
+          ""
+        ],
+        [
+          "R",
+          "",
+          "Accelerate",
+          "Accelerate"
+        ],
+        [
+          "L",
+          "Look around",
+          "Brake",
+          "Brake"
+        ],
+        [
+          "A",
+          "Jump",
+          "Reverse",
+          ""
+        ],
+        [
+          "B",
+          "Run",
+          "Drive",
+          ""
+        ],
+        [
+          "X",
+          "Hail your taxi",
+          "",
+          ""
+        ],
+        [
+          "Y",
+          "Get in",
+          "Get out",
+          "Get out"
+        ]
+      ]
+    }
+  ],
+  "notes": [],
+  "reels": [
+    {
+      "label": "Crazy Taxi Decompiled! Part 1",
+      "url": "https://www.instagram.com/reel/DexUUJZxsxl/",
+      "cover": "cover_ct1.jpg"
+    }
+  ],
+  "screenshots": "dreamcast/Crazy Taxi (Europe) (En,Ja)/walking-tour",
+  "release": {
+    "tag_prefix": "crazy-taxi-europe-walking-tour-v",
+    "patch": "*.bps",
+    "manifest": "manifest.js"
+  },
+  "card": "walking_tour_7.png"
+}

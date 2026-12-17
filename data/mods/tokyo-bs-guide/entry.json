@@ -1,0 +1,228 @@
+{
+  "title": "Tokyo BS Guide",
+  "game": "Tokyo Bus Guide",
+  "console": "Sega Dreamcast",
+  "summary": "Get off the bus and walk as one of the game's own pedestrians, take any traffic car or parked taxi, and drive around Tokyo with the route rules switched off.",
+  "features": [
+    "Step off the bus at the door: you become one of the game's own pedestrian sprites and the camera follows you.",
+    "Take any traffic car or parked taxi.",
+    "Horn, radio through the game's own music, handbrake, turbo, and a ghost mode that lets a car fly.",
+    "Penalties never lower the score, and are off entirely while you are out of the bus.",
+    "Ride trains, the Yurikamome and the Ferris wheel, and fly them.",
+    "Fly a helicopter and a Boeing 747, and drop cars out of the 747.",
+    "Wings for the bus: slide the 747's wings out and fly it.",
+    "Skydive: jump out mid-air, land on car roofs or the 747's back, jump from car to car, or grab a falling car and drive it.",
+    "Board the plane or the helicopter in mid-air.",
+    "Buildings, fences, guardrails, bridge walls and street props are solid: climb onto roofs, station platforms and rail viaducts.",
+    "Swim in Wangan's bay and Shinjuku's canal.",
+    "Long jump and double jump.",
+    "All courses unlocked."
+  ],
+  "tables": [
+    {
+      "title": "Where to Find the Rides",
+      "head": [
+        "Course",
+        "Rides"
+      ],
+      "rows": [
+        [
+          "Ome",
+          "Helicopter and Boeing 747, anywhere on the route"
+        ],
+        [
+          "Shinjuku",
+          "Trains"
+        ],
+        [
+          "Wangan",
+          "Ferris wheel and Yurikamome in the first half, Boeing 747 mid-route (day and evening)"
+        ]
+      ]
+    },
+    {
+      "title": "Controls",
+      "head": [
+        "Button",
+        "Bus",
+        "On Foot",
+        "Car",
+        "Train",
+        "Ferris Wheel",
+        "Helicopter",
+        "Boeing 747"
+      ],
+      "rows": [
+        [
+          "Stick",
+          "Steer; flying: tilt the nose (up = nose down)",
+          "Walk",
+          "Steer",
+          "",
+          "Swirl it round",
+          "Steer, climb",
+          "Turn, tilt the nose (up = nose down)"
+        ],
+        [
+          "R",
+          "Accelerate",
+          "Sprint",
+          "Accelerate",
+          "Forward",
+          "",
+          "Forward",
+          "Forward"
+        ],
+        [
+          "L",
+          "Brake",
+          "",
+          "Brake, reverse",
+          "Back",
+          "",
+          "Back",
+          "Back"
+        ],
+        [
+          "A",
+          "Announcement, close doors; flying: drill",
+          "Jump (hold and let go: long jump; again in mid-air: double jump)",
+          "Horn",
+          "",
+          "Spin it",
+          "",
+          "Drop a car (30 m up or more)"
+        ],
+        [
+          "B",
+          "Right indicator",
+          "",
+          "Handbrake",
+          "Hold still",
+          "",
+          "Quick turn",
+          "Quick turn"
+        ],
+        [
+          "X",
+          "Left indicator",
+          "",
+          "Radio",
+          "Radio",
+          "Radio",
+          "Radio",
+          "Radio"
+        ],
+        [
+          "Y",
+          "Change view (not while flying)",
+          "",
+          "Turbo",
+          "Turbo",
+          "Turbo",
+          "Turbo",
+          "Turbo"
+        ],
+        [
+          "D-pad Up",
+          "Wings out (flying: wings in, over the bus's road only)",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "D-pad Down",
+          "Get off",
+          "Get in (bus door, car)",
+          "Get out",
+          "Jump out, onto the rails",
+          "Jump out",
+          "Jump out",
+          "Jump out"
+        ],
+        [
+          "D-pad Right",
+          "On foot",
+          "First ride",
+          "",
+          "Next ride",
+          "Next ride",
+          "Next ride",
+          "Next ride"
+        ],
+        [
+          "D-pad Left",
+          "Last ride",
+          "The bus",
+          "",
+          "Previous ride",
+          "Previous ride",
+          "Previous ride",
+          "Previous ride"
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    "The camera can go inside a building.",
+    "The town loads around the bus's part of the route: far along the route from the bus, it is missing.",
+    "AI cars never collide with each other."
+  ],
+  "credits": [
+    "How the game works: learnt from [lhsazevedo's Tokyo Bus Guide decompilation](https://github.com/lhsazevedo/tokyo-bus-guide-decomp)."
+  ],
+  "reels": [
+    {
+      "label": "We Got GTA Tokyo (Bus Guide) Before GTA6",
+      "url": "https://www.instagram.com/p/Ddjm08aIJOy/",
+      "cover": "cover_gta.jpg"
+    },
+    {
+      "label": "Is This Still a Bus Simulator?, Part 1",
+      "url": "https://www.instagram.com/p/Dd3-NzLoYGv/",
+      "cover": "cover_tbg1.jpg"
+    },
+    {
+      "label": "Is This Still a Bus Simulator?, Part 2",
+      "url": "https://www.instagram.com/reel/Dd9xVTXxfQH/",
+      "cover": "cover_tbg2.jpg"
+    },
+    {
+      "label": "Is This Still a Bus Simulator?, Part 3",
+      "url": "https://www.instagram.com/reel/DekBGmdxlrv/",
+      "cover": "cover_tbg3.jpg"
+    },
+    {
+      "label": "We Got GTA Tokyo (Bus Guide) Before GTA 6",
+      "url": "https://www.youtube.com/shorts/15SddotBwH0"
+    }
+  ],
+  "apply": {
+    "tool": {
+      "name": "Universal Dreamcast Patcher",
+      "url": "https://github.com/DerekPascarella/UniversalDreamcastPatcher/releases/latest"
+    },
+    "need": "You need Tokyo Bus Guide (Japan), V1.003 (the 1999-11-24 pressing). Rev A (V2.000) is a different disc and will not work. GDI, CUE+BIN and CHD all work.",
+    "hashes": "Tokyo Bus Guide (Japan).gdi   CRC32 468C1495   MD5 346FEA58AB1A55C577138C5B04319157\ntrack01.bin                   CRC32 CA1BA208   MD5 7B2D900981E0B7B87EBF9312FD206098\ntrack02.raw                   CRC32 2FFBCC4C   MD5 9078A058A0CEBD448243935A693B4D0E\ntrack03.bin                   CRC32 38FC999F   MD5 5FA322A0642CA5352EF733842148AFE7"
+  },
+  "screenshots": "dreamcast/Tokyo Bus Guide (Japan)/tokyo-bs-guide",
+  "release": {
+    "tag_prefix": "tokyo-bus-guide-japan-tokyo-bs-guide-v",
+    "patches": [
+      {
+        "label": "Patch the Disc in English",
+        "patch": "*.BS.Guide.by.cpc.*.bps",
+        "manifest": "manifest-en.js"
+      },
+      {
+        "label": "Patch the Disc in Japanese",
+        "patch": "*.BS.Guide.JP.by.cpc.*.bps",
+        "manifest": "manifest-jp.js"
+      }
+    ]
+  },
+  "card": "tokyo_bs_guide_7.png"
+}

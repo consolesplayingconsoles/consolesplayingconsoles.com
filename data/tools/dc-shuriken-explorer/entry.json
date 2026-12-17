@@ -1,0 +1,22 @@
+{
+  "title": "DC Shuriken Explorer",
+  "repo": "consolesplayingconsoles/dc-shuriken-explorer",
+  "role": "authored",
+  "tags": [
+    "Dreamcast"
+  ],
+  "links": [
+    {
+      "label": "Open the Explorer",
+      "url": "https://consolesplayingconsoles.github.io/dc-shuriken-explorer/"
+    }
+  ],
+  "summary": "Browse a Sega Dreamcast game's models, skeletons, animations, textures, sounds and code in your browser. You open your own copy of the game and it stays on your computer: nothing is uploaded.\n\nA plain disc shows static assets; add the game's decomp and you also get assembled, textured and animated models as well as C and assembly code side by side.",
+  "shots": [
+    "img/model.png",
+    "img/skeleton.gif",
+    "img/code.png",
+    "img/audio.png",
+    "img/text.png"
+  ]
+}

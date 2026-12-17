@@ -1,0 +1,30 @@
+{
+  "title": "Roomba Rally",
+  "repo": "consolesplayingconsoles/roomba-rally",
+  "role": "authored",
+  "tags": [
+    "Roomba 651",
+    "Pico W"
+  ],
+  "description": "MicroPython firmware that makes a Raspberry Pi Pico W a Wi-Fi bridge to an iRobot Roomba 651, so the Roomba is driven from the network.",
+  "links": [
+    {
+      "label": "Read the Article",
+      "url": "https://substack.com/home/post/p-207028089"
+    }
+  ],
+  "reels": [
+    {
+      "label": "Remote Control Roomba Honks at Its Replacement",
+      "url": "https://www.youtube.com/shorts/q_0iYJSvaYk"
+    },
+    {
+      "label": "Driving an iRobot Roomba as an RC Vehicle Around My Kitchen",
+      "url": "https://www.youtube.com/watch?v=9p87VGcE8AI"
+    }
+  ],
+  "shots": [
+    "docs/photos/build.webp"
+  ],
+  "summary": "MicroPython firmware that makes a Raspberry Pi Pico W a Wi-Fi bridge to the Open Interface of an iRobot Roomba 651, so the Roomba is driven from the network: lights, tunes, hold-to-move driving, sleep and docking, with battery and sensor telemetry.\n\nThe Pico W sits in a box on the Roomba with a level shifter, wired to the serial port under the top cover. It serves an HTTP API and a command stream, and the repository carries the wiring, the API description and the probe scripts used to work out the robot's behaviour."
+}

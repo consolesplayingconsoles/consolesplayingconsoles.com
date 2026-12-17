@@ -1,0 +1,21 @@
+{
+  "title": "DC Decomp Kickoff",
+  "repo": "consolesplayingconsoles/dc-decomp-kickoff",
+  "role": "authored",
+  "tags": [
+    "Dreamcast"
+  ],
+  "links": [
+    {
+      "label": "Dreamcast-Talk Thread",
+      "url": "https://www.dreamcast-talk.com/forum/viewtopic.php?p=207663"
+    }
+  ],
+  "summary": "dc-decomp-kickoff is a full decomp toolset for Dreamcast games, from your disc and a Katana SDK to a game that plays on real hardware and beyond (mods, translations, native ports...). Its tools name the functions, write the C, prove it against the original on an SH-4 simulator and build the game from it.\n\nDocumentation and tested prompt files guide your AI agent through each game's own quirks, such as unusual assembly, edge cases and runtime bugs.",
+  "figures": [
+    {
+      "path": "docs/flow.svg",
+      "alt": "The nine steps, where each one goes back to, and the decomp-based projects"
+    }
+  ]
+}

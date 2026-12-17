@@ -1,0 +1,9 @@
+{
+  "title": "satrecomp",
+  "repo": "consolesplayingconsoles/satrecomp",
+  "role": "fork",
+  "tags": [
+    "Saturn"
+  ],
+  "description": "Fixes CD audio sectors reaching the data buffer and VDP2 layer blending, and checks a git checkout of the toolkit for changes."
+}

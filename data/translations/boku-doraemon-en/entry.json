@@ -1,0 +1,55 @@
+{
+  "title": "Boku Doraemon: English",
+  "game": "Boku Doraemon",
+  "console": "Sega Dreamcast",
+  "language": "English",
+  "summary": "English patch for the Dreamcast game Boku Doraemon (Japan).",
+  "features": [
+    "The title screen, the dialogue and the minigame instructions are in English."
+  ],
+  "tables": [],
+  "notes": [
+    "The month sign (月) next to the date on the main screen stays in Japanese, as there is no room for a word there. It does not affect gameplay."
+  ],
+  "reels": [
+    {
+      "label": "Boku Doraemon Translated!",
+      "url": "https://www.youtube.com/shorts/uCRn2K47YCU"
+    },
+    {
+      "label": "The Opening Scene of Boku Doraemon Is Finally Translated! Right in the Feels!",
+      "url": "https://www.youtube.com/shorts/N6LMVFIR49E"
+    },
+    {
+      "label": "Doraemon English Patch Is Almost Ready",
+      "url": "https://www.instagram.com/p/DcwAOk9oXxa/",
+      "cover": "cover_doraemondc.jpg"
+    },
+    {
+      "label": "Boku Doraemon 100% in English (Dreamcast)",
+      "url": "https://www.instagram.com/p/DdXlo0OIm_X/",
+      "cover": "cover_boku.jpg"
+    }
+  ],
+  "apply": {
+    "tool": {
+      "name": "Universal Dreamcast Patcher",
+      "url": "https://github.com/DerekPascarella/UniversalDreamcastPatcher/releases/latest"
+    },
+    "need": "You need a GDI image of the original Japanese game. GDI, CUE+BIN and CHD all work.",
+    "hashes": "MD5 dec050e5b1fa3231eb6d89938fd1089b"
+  },
+  "screenshots": "dreamcast/Boku Doraemon (Japan)/en",
+  "release": {
+    "tag_prefix": "boku-doraemon-japan-v",
+    "patch": "*T-En.by.cpc.*.bps",
+    "manifest": "manifest-en.js"
+  },
+  "links": [
+    {
+      "label": "Dreamcast-Talk Thread",
+      "url": "https://www.dreamcast-talk.com/forum/viewtopic.php?t=14037"
+    }
+  ],
+  "card": "boku_doraemon_2.png"
+}

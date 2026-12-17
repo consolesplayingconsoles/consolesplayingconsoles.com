@@ -1,0 +1,17 @@
+{
+  "title": "Sonic Adventure",
+  "repo": "consolesplayingconsoles/sonic-adventure-decomp",
+  "role": "authored",
+  "status": "Experiment",
+  "tags": [
+    "Dreamcast"
+  ],
+  "description": "An experiment in matching decompilation.",
+  "summary": "An experiment in matching decompilation, and not an active decomp. Sonic Adventure has a complete matching decompilation: [reshaped/sonic-adventure](https://github.com/reshaped/sonic-adventure), which rebuilds the whole game, the Katana SDK code it links included, from source.",
+  "links": [
+    {
+      "label": "Built With DC Decomp Kickoff",
+      "url": "../tools/dc-decomp-kickoff/"
+    }
+  ]
+}

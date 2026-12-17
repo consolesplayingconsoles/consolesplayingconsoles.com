@@ -1,0 +1,114 @@
+{
+  "title": "Wait, this is not Namek",
+  "game": "Sonic the Hedgehog",
+  "console": "Sega Mega Drive / Genesis",
+  "summary": "Goku runs, flies and fights through every zone with his Dragon Ball Z moves, against DBZ fighters in place of the badniks and Buzz Lightyear in place of Robotnik.",
+  "features": [
+    "Goku replaces Sonic, with punches, kicks, guard, flight and five special moves.",
+    "The badniks are DBZ fighters: Krillin, Vegeta, Frieza, Gohan, Trunks, Ginyu, Recoome, Cell and the androids.",
+    "Buzz Lightyear is the boss, Eggmobile included, up to the Final Zone.",
+    "Krillin plays the special stages.",
+    "Invincibility is Super Saiyan.",
+    "Walls and blocks Sonic broke by spinning break under Goku's attacks."
+  ],
+  "tables": [
+    {
+      "title": "Controls",
+      "head": [
+        "Button",
+        "Action"
+      ],
+      "rows": [
+        [
+          "C",
+          "Jump"
+        ],
+        [
+          "A",
+          "Punch"
+        ],
+        [
+          "B",
+          "Kick"
+        ],
+        [
+          "Down",
+          "Guard"
+        ],
+        [
+          "C + Up",
+          "Fly up"
+        ],
+        [
+          "C + Down",
+          "Fly down"
+        ],
+        [
+          "Start",
+          "Pause, with the special moves list"
+        ]
+      ]
+    },
+    {
+      "title": "Special Moves",
+      "head": [
+        "Move",
+        "Input (facing right)"
+      ],
+      "rows": [
+        [
+          "Kamehameha",
+          "→ ↓ ← A"
+        ],
+        [
+          "Energy blast",
+          "← → A"
+        ],
+        [
+          "Dash elbow",
+          "↓ ← A"
+        ],
+        [
+          "Jump knee lift",
+          "↓ ↑ B"
+        ],
+        [
+          "Flurry kick",
+          "← ↓ → B"
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    "No Kamehameha during boss fights."
+  ],
+  "reels": [
+    {
+      "label": "Wait, This Is Not Namek, Part 1",
+      "url": "https://www.instagram.com/p/DeDCIuTx9-_/",
+      "cover": "cover_namek1.jpg"
+    },
+    {
+      "label": "Wait, This Is Not Namek, Part 2",
+      "url": "https://www.instagram.com/p/DeHyDm0xMuv/",
+      "cover": "cover_namek2.jpg"
+    },
+    {
+      "label": "Wait, This Is Not Namek, Part 3",
+      "url": "https://www.instagram.com/p/DePnNYOxsFn/",
+      "cover": "cover_namek3.jpg"
+    },
+    {
+      "label": "Wait, This Is Not Namek, Part 4",
+      "url": "https://www.instagram.com/reel/DeXsTwRopi-/",
+      "cover": "cover_namek4.jpg"
+    }
+  ],
+  "screenshots": "megadrive/Sonic The Hedgehog (USA, Europe)/wait-this-is-not-namek",
+  "release": {
+    "tag_prefix": "sonic-the-hedgehog-usa-eu-wait-this-is-not-namek-v",
+    "patch": "*.bps",
+    "manifest": "manifest.js"
+  },
+  "card": "wait_this_is_not_namek_1.png"
+}

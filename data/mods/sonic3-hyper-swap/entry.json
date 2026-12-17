@@ -1,0 +1,74 @@
+{
+  "title": "Sonic 3 Hyper Swap",
+  "game": "Sonic 3 & Knuckles",
+  "console": "Sega Mega Drive / Genesis",
+  "summary": "Press C to swap between Sonic and Knuckles mid-level, even mid-air. Super form is free and stays on until you drop it.",
+  "features": [
+    "Swap between Sonic and Knuckles at any moment.",
+    "Every act starts with all 7 Chaos Emeralds, and rings are topped up to 50 when you transform.",
+    "Once Super, you stay Super with no ring drain.",
+    "Level select and debug mode are on."
+  ],
+  "tables": [
+    {
+      "title": "Controls",
+      "head": [
+        "Button",
+        "Action"
+      ],
+      "rows": [
+        [
+          "A",
+          "Jump"
+        ],
+        [
+          "B",
+          "In the air: transform into Super; again to drop back"
+        ],
+        [
+          "C",
+          "Swap character (from Tails, you become Sonic)"
+        ],
+        [
+          "Start",
+          "Pause"
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    "Tails is not a swap target.",
+    "The lives icon doesn't change when you swap.",
+    "No swapping while Super: drop it with B first.",
+    "Elemental shield moves are unreachable, since B transforms first.",
+    "As Knuckles, B transforms instead of gliding: glide with A.",
+    "In the Knuckles cutscenes (Mushroom Hill act 1, Lava Reef act 2), if you are Knuckles you meet yourself."
+  ],
+  "reels": [
+    {
+      "label": "Sonic and Knuckles Reached Their Perfect Forms, Part 1",
+      "url": "https://www.instagram.com/p/Dc_aNNZIyDN/",
+      "cover": "cover_swap.jpg"
+    },
+    {
+      "label": "Sonic and Knuckles Reached Their Perfect Forms, Part 2",
+      "url": "https://www.instagram.com/p/DdCe7kQxIrQ/",
+      "cover": "cover_sk.jpg"
+    },
+    {
+      "label": "Sonic 3 & Knuckles Mod With Free Hyper and Character Swap",
+      "url": "https://www.youtube.com/shorts/1j6HJCLmIF0"
+    }
+  ],
+  "screenshots": "megadrive/Sonic & Knuckles + Sonic 3 (World)/sonic3-hyper-swap",
+  "base": {
+    "name": "Sonic & Knuckles + Sonic 3 (World)",
+    "sha1": "cfbf98c36c776677290a872547ac47c53d2761d6"
+  },
+  "rom_name": "Sonic & Knuckles [Hyper Swap by cpc {version}].bin",
+  "release": {
+    "tag_prefix": "sonic-and-knuckles-sonic-3-world-hyper-swap-v",
+    "patch": "*.bps"
+  },
+  "card": "sonic3_hyper_swap_1.png"
+}
