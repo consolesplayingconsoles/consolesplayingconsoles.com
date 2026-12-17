@@ -1,0 +1,89 @@
+/* The site's own components, one block each, over the building blocks in ui.css. */
+
+/* page header and menu */
+.top { background: var(--bg); border-bottom: var(--border) solid var(--line); z-index: 5; }
+.top-in { max-width: var(--page); margin: 0 auto; padding: 12px 16px 0; }
+.brand { display: flex; align-items: center; gap: 14px; }
+.brand img { width: clamp(52px, 15vw, 72px); height: clamp(52px, 15vw, 72px); flex: none; border-radius: 50%; border: var(--border) solid var(--orange); background: #fff; }
+/* the name stays on one line: its 25 letters are sized to the room beside the logo */
+.brand b { font: 400 clamp(8px, calc((100vw - 32px - clamp(52px, 15vw, 72px) - 14px) / 25.5), 14px)/1.6 var(--px); text-transform: uppercase; white-space: nowrap; }
+.brand em { font-style: normal; color: var(--orange); }
+/* the menu takes two lines on a phone: its words and gaps shrink a little on the narrowest */
+.menu { display: flex; flex-wrap: wrap; gap: 0 clamp(8px, 2.8vw, 22px); margin-top: 10px; }
+.menu > * { font: 400 clamp(9.4px, 2.94vw, 11px) var(--px); padding: 8px 0 10px; white-space: nowrap; border-bottom: 4px solid transparent; }
+.menu [aria-current] { color: var(--orange); border-color: var(--orange); }
+.menu .off { color: #4a628f; cursor: default; }
+@media (min-width: 860px) { .top { position: sticky; top: 0; } }
+
+/* the news: one column of posts, each on its own card */
+.feed { display: grid; gap: 20px; grid-template-columns: minmax(0, 720px); justify-content: center; }
+.post { container-type: inline-size; padding: 18px 16px; background: var(--card); border: var(--border) solid var(--line); overflow-wrap: break-word; }
+@media (min-width: 700px) { .post { padding: 24px 28px; } }
+.post .title a:hover, .post .title a:focus-visible { color: var(--orange); }
+.post > ul, .post > ol { margin: 0 0 14px; padding-left: 24px; font: 17px/1.55 var(--read); }
+.post > .gallery, .post > .tiles, .post > .embed, .post > .grid { margin: 18px 0; }
+.post > .embed:not(.wide) { max-width: 340px; margin-left: auto; margin-right: auto; }
+.post > .grid { gap: 12px; }
+@media (max-width: 699px) { .post .card:not(.project) .card-body { padding: 10px 7px 12px 8px; } }   /* room for an eight-letter word at 320px */
+@media (min-width: 700px) { .post > .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .post > .grid.wide { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.post > .cta { margin: 20px 0; }
+.post > :last-child { margin-bottom: 0; }
+
+/* videos: a cover with a play button, Instagram's box, and the player over the page */
+.tile { position: relative; display: grid; place-items: center; aspect-ratio: 9 / 16; overflow: hidden; border-radius: var(--round);
+        background: var(--card-2) center / cover; outline: 0 solid var(--orange); }
+.tile:hover, .tile:focus-visible { outline-width: 3px; }
+.tile::before { content: ""; position: absolute; inset: 0; background: rgba(8,21,39,.4); }
+.tile-play { position: relative; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: var(--orange); color: var(--bg); font-size: 30px; }
+.tile b { position: absolute; left: 0; right: 0; bottom: 0; padding: 8px 6px; background: var(--bg); font: 400 9px/1.4 var(--px); text-transform: uppercase; text-align: center; }
+/* Instagram's box: a 4:5 video between its own header and footer */
+.embed.instagram { aspect-ratio: auto; height: calc(min(100cqw, 340px) * 1.25 + 210px); background: #fff; }
+.player { width: min(420px, calc(100vw - 16px)); max-height: calc(100dvh - 16px); padding: 0; border: var(--border) solid var(--line); background: var(--bg); color: inherit; overflow: hidden; }
+.player::backdrop { background: rgba(4,10,20,.85); }
+.player-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 10px; font-size: 15px; }
+.player-bar .cta { padding: 6px 10px; font-size: 10px; }
+.player .embed { aspect-ratio: auto; height: min(760px, calc(100dvh - 80px)); border-radius: 0; background: #fff; }
+
+/* the drop zone and the games it needs */
+.drop { display: block; border: var(--border) dashed var(--line); padding: 16px 12px; text-align: center; color: var(--muted); cursor: pointer; }
+.drop .icon { display: block; margin: 0 auto 6px; font-size: 36px; color: var(--orange); }
+.drop.over { border-color: var(--orange); }
+.drop input { display: none; }
+.needs { list-style: none; padding: 0; margin: 10px 0; display: grid; gap: 6px; }
+.needs li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 8px; background: var(--card-2); padding: 8px 10px; }
+.needs .state { color: var(--muted); white-space: nowrap; }
+.needs .state.ready { color: var(--green); }
+.needs .file { grid-column: 1 / -1; font: 11px/1.4 ui-monospace, Menlo, monospace; color: var(--muted); overflow-wrap: anywhere; }
+.status { display: block; margin-top: 10px; font-size: 16px; text-align: center; }
+/* while the page works: a spinner before the step it is on */
+.status.busy::before { content: ""; display: inline-block; width: 11px; height: 11px; margin-right: 8px; vertical-align: -1px;
+  border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: spin .8s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .status.busy::before { animation-duration: 3s; } }
+
+/* footer */
+.foot { margin-top: 34px; padding-top: 18px; border-top: var(--border) solid var(--line); }
+.socials { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 16px; }
+.status + .cta.tip { margin-top: 16px; }
+.cta.tip { width: fit-content; max-width: 100%; margin-left: auto; margin-right: auto; padding: 12px 18px; }
+
+/* a card's status badge: icon and words, so it does not rest on colour alone */
+.card .badge { display: inline-flex; align-items: center; gap: 8px; align-self: flex-start; margin-top: 10px; padding: 7px 10px; }
+.card .badge .icon { font-size: 16px; }
+/* a mod's card: the console tiny above the game, the game a bit bigger */
+.card:not(.project) .overline { font-size: 11px; }
+.card:not(.project) strong { font-size: 15px; margin-block: auto; padding-block: 8px 10px; }   /* the name centred in the space between the game and the date */
+@media (max-width: 699px) { .card:not(.project) strong { font-size: 12px; } }   /* two cards a row on a phone: a nine-letter name on one line */
+.card-top { display: block; margin-bottom: 4px; font: 400 8px/1.5 var(--px); text-transform: uppercase; letter-spacing: 1px; color: var(--muted); }
+.badge.get { border-color: var(--terracotta); color: var(--terracotta); }
+
+/* the page's plain text is for readers without scripts and for search engines; with scripts, its skeleton shows until it draws */
+.js #view > .static { display: none; }
+html:not(.js) #view > .loading { display: none; }
+
+/* the news feed: a post cut at about a screen, fading into a link to its page */
+.post.teaser { position: relative; max-height: max(600px, 80vh); overflow: hidden; }
+.post.teaser > .more { display: none; }
+.post.teaser.cut::after { content: ""; position: absolute; inset: auto 0 0; height: 160px; pointer-events: none;
+  z-index: 1; background: linear-gradient(to bottom, transparent, var(--card) 75%); }
+.post.teaser.cut > .more { display: inline-flex; position: absolute; z-index: 2; bottom: 18px; left: 50%; transform: translateX(-50%); width: auto; margin: 0; white-space: nowrap; }

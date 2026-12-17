@@ -1,0 +1,15 @@
+{
+  "title": "Power Stone",
+  "repo": "Subarasheese/powerstone-decomp",
+  "role": "contributed",
+  "status": "Complete",
+  "tags": [
+    "Dreamcast"
+  ],
+  "links": [
+    {
+      "label": "Built With DC Decomp Kickoff",
+      "url": "../tools/dc-decomp-kickoff/"
+    }
+  ]
+}

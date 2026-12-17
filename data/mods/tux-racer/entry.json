@@ -1,0 +1,64 @@
+{
+  "title": "Tux Racer",
+  "game": "Crazy Taxi",
+  "console": "Sega Dreamcast",
+  "summary": "Take your fares down Bunny Hill, the first course of *Extreme Tux Racer*.",
+  "features": [
+    "1.5 km of snow and ice in place of the city: Bunny Hill three times in a row.",
+    "12 customers along the way down.",
+    "Mind the trees: you can crash into their trunks.",
+    "The course's own sky.",
+    "No time limit: a NO TIME LIMIT entry on the rules screen, next to 3, 5 and 10 minutes."
+  ],
+  "tables": [
+    {
+      "title": "Controls",
+      "head": [
+        "Button",
+        "In the Taxi"
+      ],
+      "rows": [
+        [
+          "Stick",
+          "Steer"
+        ],
+        [
+          "R",
+          "Accelerate"
+        ],
+        [
+          "L",
+          "Brake"
+        ],
+        [
+          "A",
+          "Reverse"
+        ],
+        [
+          "B",
+          "Drive"
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    "Bunny Hill was originally built for a linear racing game, where you only go forward at speed. The mod keeps that tunnel shape."
+  ],
+  "credits": [
+    "Bunny Hill is by Jasmin Patry, from [Extreme Tux Racer](https://sourceforge.net/projects/extremetuxracer/) 0.8.1 (GPL v2)."
+  ],
+  "reels": [
+    {
+      "label": "Crazy Taxi Decompiled! Part 2",
+      "url": "https://www.instagram.com/reel/DfCv8f5x_46/",
+      "cover": "cover_ct2.jpg"
+    }
+  ],
+  "screenshots": "dreamcast/Crazy Taxi (Europe) (En,Ja)/tux-racer",
+  "release": {
+    "tag_prefix": "crazy-taxi-europe-tux-racer-v",
+    "patch": "*.bps",
+    "manifest": "manifest.js"
+  },
+  "card": "tux_racer_2.png"
+}

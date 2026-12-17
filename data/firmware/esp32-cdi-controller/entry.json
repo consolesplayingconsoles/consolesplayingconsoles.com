@@ -1,0 +1,24 @@
+{
+  "title": "CD-i Bluetooth Controller",
+  "repo": "consolesplayingconsoles/esp32-cdi-controller",
+  "role": "authored",
+  "tags": [
+    "CD-i",
+    "ESP32"
+  ],
+  "summary": "Arduino sketch that makes an ESP32 behave as a Philips CD-i joypad, so a Bluetooth gamepad plays a CD-i 450 wirelessly.\n\nThe repository covers the controller port wiring, the level shifter, the handshake and the packet protocol.",
+  "figures": [
+    {
+      "path": "docs/schematic.svg",
+      "alt": "Wiring schematic"
+    }
+  ],
+  "reels": [
+    {
+      "label": "Philips CD-i + ESP32 + 8BitDo",
+      "url": "https://www.instagram.com/reel/DfnMWT9RUBt/",
+      "cover": "cover_cdi.jpg",
+      "embed": true
+    }
+  ]
+}

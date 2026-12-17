@@ -1,0 +1,40 @@
+{
+  "title": "Random Green Hill",
+  "game": "Sonic the Hedgehog",
+  "console": "Sega Mega Drive / Genesis",
+  "summary": "Green Hill's level layout is scrambled into an unfamiliar, cursed remix, with infinite lives because the random geometry can be brutal.",
+  "features": [
+    "Green Hill's layout is randomised: expect odd loops, dead ends and improbable jumps.",
+    "Infinite lives.",
+    "The other zones are stock."
+  ],
+  "tables": [],
+  "notes": [],
+  "reels": [
+    {
+      "label": "Random Green Hill Zone Mod, Part 1",
+      "url": "https://www.instagram.com/p/DcqVSEAxe3V/",
+      "cover": "cover_greenhill1.jpg"
+    },
+    {
+      "label": "Random Green Hill Zone Mod, Part 2",
+      "url": "https://www.instagram.com/p/DdmMZ70RRNd/",
+      "cover": "cover_greenhill.jpg"
+    },
+    {
+      "label": "Random Green Hill Mod With Unlimited Jumps",
+      "url": "https://www.youtube.com/shorts/vEnWCmSh-hI"
+    }
+  ],
+  "screenshots": "megadrive/Sonic The Hedgehog (USA, Europe)/random-green-hill",
+  "base": {
+    "name": "Sonic The Hedgehog (USA, Europe)",
+    "sha1": "6ddb7de1e17e7f6cdb88927bd906352030daa194"
+  },
+  "rom_name": "Sonic The Hedgehog [Random Green Hill by cpc {version}].bin",
+  "release": {
+    "tag_prefix": "sonic-the-hedgehog-usa-eu-bonus-mods-v",
+    "patch": "*Random_Green_Hill*.bps"
+  },
+  "card": "random_green_hill_1.png"
+}

@@ -1,0 +1,96 @@
+{
+  "title": "Snake Way",
+  "game": "Crazy Taxi",
+  "console": "Sega Dreamcast",
+  "summary": "Pick up fares on Snake Way, Namek and the Ruined City, with Goku, Nail, Mr. Satan or Trunks at the wheel. The stages and characters come from *Dragon Ball Z: Infinite World* (PlayStation 2).",
+  "features": [
+    "Three stages in place of the city: Snake Way, Namek and the Ruined City.",
+    "Four cabbies: Goku, Nail, Mr. Satan and Trunks. Any of them can drive on any stage.",
+    "Customers to pick up and drop off on every stage.",
+    "Step out of the cab and walk, run and jump.",
+    "Hail your taxi if you lost it.",
+    "No cabbie's or customers' voices.",
+    "No time limit: a NO TIME LIMIT entry on the rules screen, next to 3, 5 and 10 minutes."
+  ],
+  "tables": [
+    {
+      "title": "Controls",
+      "head": [
+        "Button",
+        "On Foot",
+        "In the Taxi"
+      ],
+      "rows": [
+        [
+          "Stick",
+          "Walk",
+          "Steer"
+        ],
+        [
+          "R",
+          "",
+          "Accelerate"
+        ],
+        [
+          "L",
+          "Look around",
+          "Brake"
+        ],
+        [
+          "A",
+          "Jump",
+          "Reverse"
+        ],
+        [
+          "B",
+          "Run",
+          "Drive"
+        ],
+        [
+          "X",
+          "Hail your taxi",
+          ""
+        ],
+        [
+          "Y",
+          "Get in",
+          "Get out"
+        ],
+        [
+          "D-pad up",
+          "",
+          "Put the taxi back if it is stuck"
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    "The maps and models are downscaled from the PlayStation 2 game.",
+    "Crazy Taxi is not built for the hills of Namek, so the taxi can get stuck. If it does, press up on the d-pad to put it back where it last had good ground.",
+    "Namek and the Ruined City were originally built as fighting arenas rather than for exploring. They have a few gaps, unchanged from the PlayStation 2 game."
+  ],
+  "reels": [
+    {
+      "label": "Crazy Taxi Decompiled! Part 4",
+      "url": "https://www.instagram.com/reel/DfRemPvRd4t/",
+      "cover": "cover_ct4.jpg"
+    },
+    {
+      "label": "Crazy Taxi Decompiled! Part 5",
+      "url": "https://www.instagram.com/reel/DfXQBXJxI0P/",
+      "cover": "cover_ct5.jpg"
+    },
+    {
+      "label": "Lost the Remote and Made a New One",
+      "url": "https://www.instagram.com/reel/DfmRFXWxy7w/",
+      "cover": "cover_remote.jpg"
+    }
+  ],
+  "screenshots": "dreamcast/Crazy Taxi (Europe) (En,Ja)/snake-way",
+  "release": {
+    "tag_prefix": "crazy-taxi-europe-snake-way-v",
+    "patch": "*.bps",
+    "manifest": "manifest.js"
+  },
+  "card": "snake_way_2.png"
+}

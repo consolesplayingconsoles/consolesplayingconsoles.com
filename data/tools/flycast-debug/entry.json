@@ -1,0 +1,16 @@
+{
+  "title": "Flycast",
+  "repo": "consolesplayingconsoles/flycast-debug",
+  "role": "fork",
+  "tags": [
+    "Dreamcast",
+    "NAOMI"
+  ],
+  "description": "A set of custom features to support debugging decomps: the GDB debugger stops on a jump to address 0, and a monitor command stops when a word passes a value.",
+  "links": [
+    {
+      "label": "DC Decomp Kickoff",
+      "url": "../tools/dc-decomp-kickoff/"
+    }
+  ]
+}

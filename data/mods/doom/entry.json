@@ -1,0 +1,67 @@
+{
+  "title": "Doom",
+  "game": "Crazy Taxi",
+  "console": "Sega Dreamcast",
+  "summary": "Drive the taxi through E1M1, the first level of *Doom*, and pick up fares in its rooms and corridors.",
+  "features": [
+    "E1M1 in place of the city, with its own textures and lighting.",
+    "Start where you start in Doom.",
+    "Drive through the doors: they are all open.",
+    "12 customers, in different places on every run.",
+    "No time limit: a NO TIME LIMIT entry on the rules screen, next to 3, 5 and 10 minutes."
+  ],
+  "tables": [
+    {
+      "title": "Controls",
+      "head": [
+        "Button",
+        "In the Taxi"
+      ],
+      "rows": [
+        [
+          "Stick",
+          "Steer"
+        ],
+        [
+          "R",
+          "Accelerate"
+        ],
+        [
+          "L",
+          "Brake"
+        ],
+        [
+          "A",
+          "Reverse"
+        ],
+        [
+          "B",
+          "Drive"
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    "This mod is experimental, made for fun and released for anyone who wants to try it.",
+    "Crazy Taxi is not an indoors game, so collisions with the walls can be tricky: expect to go into a wall now and then, and the mod pulls you back out.",
+    "Customers and their destinations are random, as a test, so some routes may not make sense.",
+    "The mod turns some walls into ramps, but you are driving a car: there is always a way out, though it can get frustrating. Phobos is not an accessible moon."
+  ],
+  "credits": [
+    "E1M1 and its textures: [Doom](https://en.wikipedia.org/wiki/Doom_%281993_video_game%29) shareware (doom1.wad) by id Software, included unmodified with the release."
+  ],
+  "reels": [
+    {
+      "label": "Crazy Taxi Decompiled! Part 3",
+      "url": "https://www.instagram.com/reel/DfF62DVxLiG/",
+      "cover": "cover_ct3.jpg"
+    }
+  ],
+  "screenshots": "dreamcast/Crazy Taxi (Europe) (En,Ja)/doom",
+  "release": {
+    "tag_prefix": "crazy-taxi-europe-doom-v",
+    "patch": "*.bps",
+    "manifest": "manifest.js"
+  },
+  "card": "doom_2.png"
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Rayman 2: The Great Escape",
+  "repo": "Subarasheese/ray2dc-decomp",
+  "role": "contributed",
+  "status": "In Progress",
+  "tags": [
+    "Dreamcast"
+  ],
+  "description": "A decompilation of Rayman 2: The Great Escape (Dreamcast).",
+  "links": [
+    {
+      "label": "Built With DC Decomp Kickoff",
+      "url": "../tools/dc-decomp-kickoff/"
+    }
+  ]
+}
