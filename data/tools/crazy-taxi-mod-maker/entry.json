@@ -1,0 +1,16 @@
+{
+  "title": "Crazy Taxi Mod Maker",
+  "repo": "consolesplayingconsoles/crazy-taxi-mod-maker",
+  "role": "authored",
+  "tags": [
+    "Dreamcast"
+  ],
+  "summary": "An AI agent skill for modding Crazy Taxi on the Dreamcast, from the idea to the release patch. Describe your mod in your own words, and the skill plans it and builds it with you.",
+  "reels": [
+    {
+      "label": "Crazy Taxi Decompiled! Part 9",
+      "url": "https://www.instagram.com/reel/Dg22KSqxnXN/",
+      "cover": "cover_ct9.jpg"
+    }
+  ]
+}

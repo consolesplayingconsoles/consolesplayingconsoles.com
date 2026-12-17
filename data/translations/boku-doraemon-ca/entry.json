@@ -1,0 +1,36 @@
+{
+  "title": "Boku Doraemon: Catalan",
+  "game": "Boku Doraemon",
+  "console": "Sega Dreamcast",
+  "language": "Catalan",
+  "summary": "Catalan patch for the Dreamcast game Boku Doraemon (Japan).",
+  "features": [
+    "The title screen, the dialogue and the minigame instructions are in Catalan."
+  ],
+  "tables": [],
+  "notes": [
+    "The month sign (月) next to the date on the main screen stays in Japanese, as there is no room for a word there. It does not affect gameplay."
+  ],
+  "reels": [],
+  "apply": {
+    "tool": {
+      "name": "Universal Dreamcast Patcher",
+      "url": "https://github.com/DerekPascarella/UniversalDreamcastPatcher/releases/latest"
+    },
+    "need": "You need a GDI image of the original Japanese game. GDI, CUE+BIN and CHD all work.",
+    "hashes": "MD5 dec050e5b1fa3231eb6d89938fd1089b"
+  },
+  "screenshots": "dreamcast/Boku Doraemon (Japan)/ca",
+  "release": {
+    "tag_prefix": "boku-doraemon-japan-v",
+    "patch": "*T-Ca.by.cpc.*.bps",
+    "manifest": "manifest-ca.js"
+  },
+  "links": [
+    {
+      "label": "Dreamcast-Talk Thread",
+      "url": "https://www.dreamcast-talk.com/forum/viewtopic.php?t=14037"
+    }
+  ],
+  "card": "dialog_1.png"
+}

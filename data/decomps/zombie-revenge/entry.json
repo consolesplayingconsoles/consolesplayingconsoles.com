@@ -1,0 +1,15 @@
+{
+  "title": "Zombie Revenge",
+  "repo": "consolesplayingconsoles/zombie-revenge-decomp",
+  "role": "authored",
+  "status": "Complete",
+  "tags": [
+    "Dreamcast"
+  ],
+  "links": [
+    {
+      "label": "Built With DC Decomp Kickoff",
+      "url": "../tools/dc-decomp-kickoff/"
+    }
+  ]
+}

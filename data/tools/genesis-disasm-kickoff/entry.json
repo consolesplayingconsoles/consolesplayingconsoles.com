@@ -1,0 +1,9 @@
+{
+  "title": "Genesis Disasm Kickoff",
+  "repo": "consolesplayingconsoles/genesis-disasm-kickoff",
+  "role": "authored",
+  "tags": [
+    "Mega Drive"
+  ],
+  "summary": "A Claude skill that starts a disassembly of a Sega Mega Drive family game (Mega Drive/Genesis, Pico) from your own ROM.\n\nIt traces the code, finds how the engine dispatches, locates tables, text and art, and writes it up. It produces a map and a repo, not a decompilation."
+}

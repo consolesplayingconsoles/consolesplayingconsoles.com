@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <circle cx="32" cy="32" r="29" fill="#f48d2e" stroke="#1f2633" stroke-width="4"/>
+  <path d="M32 3v16" stroke="#1f2633" stroke-width="5"/>
+  <rect x="10" y="19" width="44" height="26" rx="4" fill="#487264" stroke="#1f2633" stroke-width="3"/>
+  <text x="32" y="37.5" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-style="italic" font-size="15" fill="#f7f6fb" stroke="#1f2633" stroke-width="1.2" paint-order="stroke">CPC</text>
+</svg>

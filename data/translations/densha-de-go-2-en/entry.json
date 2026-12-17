@@ -1,0 +1,32 @@
+{
+  "title": "Densha de Go! 2: English",
+  "game": "Densha de Go! 2 Kousoku-hen 3000-bandai",
+  "console": "Sega Dreamcast",
+  "language": "English",
+  "summary": "First test build of the English translation: a port of [Zoinkity and mikeryan's Densha de Go! 64 translation](https://www.romhacking.net/translations/2947/), with the Dreamcast-only screens translated by cpc. Everything is in English; what's left is testing and polish.",
+  "features": [
+    "Everything is in English.",
+    "No machine translation and no AI-written wording is used anywhere in this patch."
+  ],
+  "tables": [],
+  "notes": [
+    "Some screens flicker in Flycast. This is a Flycast bug, [flycast#1079](https://github.com/flyinghead/flycast/issues/1079); turning off Threaded Rendering avoids it."
+  ],
+  "reels": [],
+  "apply": {
+    "tool": {
+      "name": "Delta Patcher",
+      "url": "https://github.com/marco-calautti/DeltaPatcher"
+    },
+    "need": "Patch track03.bin with xdelta. Keep track01.bin, track02.raw and the .gdi as they are. You need Densha de Go! 2 Kousoku-hen 3000-bandai (Japan), v1.001.",
+    "hashes": "track01.bin   CRC32 6D083491   MD5 D2EDD5C2E4AB34448B24D54BFFC33519\ntrack02.raw   CRC32 A3C00C1A   MD5 C317D5D66FD15C61ED3BBD9130776E5A\ntrack03.bin   CRC32 77663752   MD5 7357EDDE08B39307B6CEF872C8EBDEB2"
+  },
+  "screenshots": "dreamcast/Densha de Go! 2 Kousoku-hen (Japan)/en",
+  "release": {
+    "tag_prefix": "densha-de-go-2-kousoku-hen-japan-v",
+    "prerelease": true,
+    "patch": "*.bps",
+    "manifest": "manifest.js"
+  },
+  "card": "densha_de_go_2_4.png"
+}

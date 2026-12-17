@@ -1,0 +1,46 @@
+{
+  "title": "Tokyo Bus Guide: English",
+  "game": "Tokyo Bus Guide",
+  "console": "Sega Dreamcast",
+  "language": "English",
+  "summary": "English patch for the Dreamcast game Tokyo Bus Guide (東京バス案内), Fortyfive, 1999. The game is rebuilt from [lhsazevedo's decompilation](https://github.com/lhsazevedo/tokyo-bus-guide-decomp), so English lines did not have to fit the Japanese ones they replace.",
+  "features": [
+    "Menus, file select and save dialogs.",
+    "The story intro and the whole instructor script.",
+    "The road sign quiz, the road signs and the driving directions.",
+    "The controller configuration screen, pad and wheel.",
+    "The penalty warnings, all 34.",
+    "The nine course cards, the route card before each run and the results table.",
+    "All 1,293 lines of passenger chat during a drive."
+  ],
+  "tables": [],
+  "notes": [
+    "The date on the route card (9月 1日) is still Japanese: the month and day are separate sprites drawn between digit sprites.",
+    "The オーライ! flag on the title screen is untouched.",
+    "Album, driver profile and practice screens, some memory card messages, and bus stop names still carry Japanese graphics."
+  ],
+  "reels": [
+    {
+      "label": "Tokyo Bus Guide Penalties Now in English!",
+      "url": "https://www.youtube.com/watch?v=J7nEjhE7NI8"
+    }
+  ],
+  "apply": {
+    "tool": {
+      "name": "Universal Dreamcast Patcher",
+      "url": "https://github.com/DerekPascarella/UniversalDreamcastPatcher/releases/latest"
+    },
+    "need": "You need the original Japanese disc, version V1.003. The later Rev A (V2.000) pressing is a different disc and this patch does not apply to it. GDI, CUE+BIN and CHD all work.",
+    "hashes": "Data track MD5 5fa322a0642ca5352ef733842148afe7"
+  },
+  "screenshots": "dreamcast/Tokyo Bus Guide (Japan)/en",
+  "skip_screenshots": [
+    "penalty-warning.png"
+  ],
+  "release": {
+    "tag_prefix": "tokyo-bus-guide-japan-v",
+    "patch": "*.bps",
+    "manifest": "manifest.js"
+  },
+  "card": "tokyo_bus_guide_7.png"
+}

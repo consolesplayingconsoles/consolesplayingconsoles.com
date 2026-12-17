@@ -1,0 +1,9 @@
+{
+  "title": "DreamPi",
+  "repo": "consolesplayingconsoles/dreampi",
+  "role": "fork",
+  "tags": [
+    "Dreamcast"
+  ],
+  "description": "Runs on Python 3, and on a Pi that is not dedicated to it."
+}

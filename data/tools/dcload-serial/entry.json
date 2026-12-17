@@ -1,0 +1,15 @@
+{
+  "title": "dcload-serial",
+  "repo": "consolesplayingconsoles/dcload-serial",
+  "role": "fork",
+  "tags": [
+    "Dreamcast"
+  ],
+  "description": "Reports a crash to the PC instead of resetting the console.",
+  "links": [
+    {
+      "label": "DC Decomp Kickoff",
+      "url": "../tools/dc-decomp-kickoff/"
+    }
+  ]
+}

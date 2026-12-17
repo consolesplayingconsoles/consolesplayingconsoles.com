@@ -1,0 +1,47 @@
+{
+  "title": "Sonic vs Robotnik",
+  "game": "Sonic the Hedgehog",
+  "console": "Sega Mega Drive / Genesis",
+  "summary": "A local 2-player fighting mod carved out of the game's boss fights: Player 1 is Sonic, Player 2 controls Robotnik and fights back.",
+  "features": [
+    "Two controllers: Robotnik reads the pad on port 2.",
+    "Boots straight to a duel picker.",
+    "Each round Sonic has 1 ring and 1 life: Robotnik wins if Sonic dies, Sonic wins if the boss is beaten.",
+    "Duels: Green Hill (the wrecking ball), Marble Zone (the flamethrower), Spring Yard (Robotnik smashes the floor blocks), Star Light (the seesaw spike ball) and Swiss Army Knife, a bonus Robotnik with every weapon."
+  ],
+  "tables": [],
+  "notes": [
+    "An asymmetric battle: Sonic and Robotnik have different skills."
+  ],
+  "reels": [
+    {
+      "label": "2 Player Sonic vs Robotnik Mod, Part 1",
+      "url": "https://www.instagram.com/p/DcwPXHhxeN4/",
+      "cover": "cover_2p1.jpg"
+    },
+    {
+      "label": "2 Player Sonic vs Robotnik Mod, Part 2",
+      "url": "https://www.instagram.com/p/Dc0yCLfoXkg/",
+      "cover": "cover_2p.jpg"
+    },
+    {
+      "label": "Teaser of My Upcoming PVP Multiplayer Patch for Sega Megadrive Sonic",
+      "url": "https://www.youtube.com/shorts/hXNjNGSokRk"
+    },
+    {
+      "label": "Robotnik With 4 Weapons Is Unstoppable. Or Is He?",
+      "url": "https://www.youtube.com/shorts/xsPjNoJ12BU"
+    }
+  ],
+  "screenshots": "megadrive/Sonic The Hedgehog (USA, Europe)/sonic-vs-robotnik",
+  "base": {
+    "name": "Sonic The Hedgehog (USA, Europe)",
+    "sha1": "6ddb7de1e17e7f6cdb88927bd906352030daa194"
+  },
+  "rom_name": "Sonic The Hedgehog [Sonic vs Robotnik by cpc {version}].bin",
+  "release": {
+    "tag_prefix": "sonic-the-hedgehog-usa-eu-sonic-vs-robotnik-v",
+    "patch": "*.bps"
+  },
+  "card": "sonic_vs_robotnik_1.png"
+}

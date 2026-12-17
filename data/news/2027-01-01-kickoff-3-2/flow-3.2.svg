@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="870" viewBox="0 0 1120 870" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222">
+  <title>dc-decomp-kickoff 3.2: what changed in the nine steps, where each one goes back to, and the decomp-based projects</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M2 1 8 5 2 9" fill="none" stroke="#222" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="back" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M2 1 8 5 2 9" fill="none" stroke="#c0392b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="track" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M2 1 8 5 2 9" fill="none" stroke="#3b6d11" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="halo" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11.2" markerHeight="11.2" orient="auto-start-reverse">
+      <path d="M2 1 8 5 2 9" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <g transform="translate(0 16)">
+
+  <!-- white border under the arrows, so they show on a dark page -->
+  <g stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#halo)">
+    <path d="M230 76V96"/>
+    <path d="M230 140V160"/>
+    <path d="M230 204V224"/>
+    <path d="M230 268V336"/>
+    <path d="M85 192H50V348H85"/>
+    <path d="M425 172H460V147H520"/>
+    <path d="M230 380V400"/>
+    <path d="M230 444V512"/>
+    <path d="M230 556V576"/>
+    <path d="M230 620V640"/>
+    <path d="M425 418H640V560"/>
+    <path d="M85 654H36V422H85"/>
+    <path d="M85 672H14V118H85"/>
+    <path d="M780 582H800V118H425"/>
+    <path d="M425 190H930V236"/>
+    <path d="M1090 253H1104V716H450V610H425"/>
+    <path d="M500 582H425"/>
+    <path d="M425 350H930V372"/>
+    <path d="M920 496V594H780"/>
+    <path d="M940 496V708H460V596H425"/>
+  </g>
+
+  <!-- groups -->
+  <g fill="#f5f5f5" stroke="none">
+    <rect x="65" y="4" width="380" height="276" rx="8"/>
+    <rect x="65" y="308" width="380" height="148" rx="8"/>
+    <rect x="65" y="484" width="380" height="212" rx="8"/>
+  </g>
+  <g font-size="12" font-weight="bold" letter-spacing="1" fill="#555">
+    <text x="77" y="21">KICKOFF</text>
+    <text x="77" y="325">GENERATE C</text>
+    <text x="77" y="501">BUILD AND RUN</text>
+  </g>
+
+  <!-- steps and the tool -->
+  <g fill="#e8e8e8" stroke="#222" stroke-width="1.2">
+    <rect x="85" y="32" width="340" height="44" rx="6"/>
+    <rect x="85" y="96" width="340" height="44" rx="6"/>
+    <rect x="85" y="160" width="340" height="44" rx="6"/>
+    <rect x="85" y="336" width="340" height="44" rx="6"/>
+    <rect x="85" y="400" width="340" height="44" rx="6"/>
+    <rect x="85" y="512" width="340" height="44" rx="6"/>
+    <rect x="85" y="576" width="340" height="44" rx="6"/>
+    <rect x="85" y="640" width="340" height="44" rx="6"/>
+    <rect x="520" y="130" width="180" height="34" rx="17"/>
+  </g>
+  <!-- the optional step -->
+  <g fill="#eef5fb" stroke="#2e86c1" stroke-width="1.4" stroke-dasharray="6 3">
+    <rect x="85" y="224" width="340" height="44" rx="6"/>
+  </g>
+  <!-- the decomp-based projects: A the port, B and C the mods, D the translation -->
+  <rect x="820" y="372" width="280" height="124" rx="8" fill="#f4f9ec"/>
+  <text x="832" y="389" font-size="12" font-weight="bold" letter-spacing="1" fill="#55703a">MODS</text>
+  <g fill="#eaf3de" stroke="#3b6d11" stroke-width="1.4">
+    <rect x="500" y="560" width="280" height="44" rx="22"/>
+    <rect x="830" y="236" width="260" height="34" rx="17"/>
+    <rect x="830" y="400" width="260" height="34" rx="17"/>
+    <rect x="830" y="444" width="260" height="34" rx="17"/>
+  </g>
+  <g stroke="none">
+    <text x="99" y="59"><tspan font-weight="bold">1</tspan>&#160;&#160;Decomp project setup</text>
+    <text x="99" y="123"><tspan font-weight="bold">2</tspan>&#160;&#160;Signature-driven baseline</text>
+    <text x="99" y="187"><tspan font-weight="bold">3</tspan>&#160;&#160;Asset mapping</text>
+    <text x="99" y="251" fill="#1f5f8b"><tspan font-weight="bold">4</tspan>&#160;&#160;Opportunity-driven optional boosts</text>
+    <text x="610" y="152" text-anchor="middle">Shuriken Explorer</text>
+    <text x="99" y="363"><tspan font-weight="bold">5</tspan>&#160;&#160;Incremental script-generated decomp</text>
+    <text x="99" y="427"><tspan font-weight="bold">6</tspan>&#160;&#160;Experience-driven agentic decomp</text>
+    <text x="99" y="539"><tspan font-weight="bold">7</tspan>&#160;&#160;Code size reduction</text>
+    <text x="99" y="603"><tspan font-weight="bold">8</tspan>&#160;&#160;Build from C</text>
+    <text x="99" y="667"><tspan font-weight="bold">9</tspan>&#160;&#160;Runtime repairs</text>
+    <text x="522" y="587" fill="#27500a"><tspan font-weight="bold">A</tspan>&#160;&#160;Native ports</text>
+    <text x="410" y="363" text-anchor="middle" font-size="15">&#8635;</text>
+    <text x="410" y="427" text-anchor="middle" font-size="15">&#8635;</text>
+    <g fill="#27500a">
+      <text x="850" y="422"><tspan font-weight="bold">B</tspan>&#160;&#160;Game mods</text>
+      <text x="850" y="258"><tspan font-weight="bold">D</tspan>&#160;&#160;Language translation</text>
+      <text x="850" y="466"><tspan font-weight="bold">C</tspan>&#160;&#160;Optimizations</text>
+    </g>
+  </g>
+
+  <!-- forward -->
+  <g stroke="#222" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)">
+    <path d="M230 76V96"/>
+    <path d="M230 140V160"/>
+    <path d="M230 204V224"/>
+    <path d="M230 268V336"/>
+    <path d="M85 192H50V348H85"/>
+    <path d="M425 172H460V147H520"/>
+    <path d="M230 380V400"/>
+    <path d="M230 444V512"/>
+    <path d="M230 556V576"/>
+    <path d="M230 620V640"/>
+    <path d="M425 418H640V560"/>
+  </g>
+
+  <!-- back -->
+  <g stroke="#c0392b" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#back)">
+    <path d="M85 654H36V422H85"/>
+    <path d="M85 672H14V118H85"/>
+    <path d="M780 582H800V118H425"/>
+  </g>
+
+  <!-- the translation: in from asset mapping, out to the build from C. The port: out to the build from C. The mods: in from the generated C, out to both builds -->
+  <g stroke="#3b6d11" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#track)">
+    <path d="M425 190H930V236"/>
+    <path d="M1090 253H1104V716H450V610H425"/>
+    <path d="M500 582H425"/>
+    <path d="M425 350H930V372"/>
+    <path d="M920 496V594H780"/>
+    <path d="M940 496V708H460V596H425"/>
+  </g>
+
+  <!-- what 3.2 adds -->
+  <g stroke="none"><rect x="320" y="109" width="95" height="18" rx="9" fill="#1f6feb"/><text x="367.5" y="122" text-anchor="middle" font-size="11" font-weight="bold" fill="#fff">rules engine</text><rect x="974" y="452" width="102" height="18" rx="9" fill="#1f6feb"/><text x="1025" y="465" text-anchor="middle" font-size="11" font-weight="bold" fill="#fff">sample prompt</text><rect x="313" y="45" width="102" height="18" rx="9" fill="#1f6feb"/><text x="364" y="58" text-anchor="middle" font-size="11" font-weight="bold" fill="#fff">multicompiler</text><rect x="313" y="589" width="102" height="18" rx="9" fill="#1f6feb"/><text x="364" y="602" text-anchor="middle" font-size="11" font-weight="bold" fill="#fff">multicompiler</text><rect x="691" y="573" width="75" height="18" rx="9" fill="#1f6feb"/><text x="728.5" y="586" text-anchor="middle" font-size="11" font-weight="bold" fill="#fff">multiport</text><rect x="994" y="408" width="82" height="18" rx="9" fill="#1f6feb"/><text x="1035" y="421" text-anchor="middle" font-size="11" font-weight="bold" fill="#fff">sample mod</text><rect x="1007" y="244" width="69" height="18" rx="9" fill="#1f6feb"/><text x="1041.5" y="257" text-anchor="middle" font-size="11" font-weight="bold" fill="#fff">SDK-free</text></g>
+
+  <!-- legend -->
+  <g font-size="12" fill="#333">
+    <rect x="14" y="722" width="1098" height="126" rx="8" fill="#fff"/>
+    <g fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M30 744H70" stroke="#222" marker-end="url(#arrow)"/>
+      <path d="M270 744H310" stroke="#c0392b" marker-end="url(#back)"/>
+      <path d="M510 744H550" stroke="#3b6d11" marker-end="url(#track)"/>
+    </g>
+    <text x="80" y="748">Next step</text>
+    <text x="320" y="748">Back to an earlier step</text>
+    <text x="560" y="748">Into or out of a decomp-based project</text>
+    <rect x="800" y="735" width="40" height="18" rx="9" fill="#e8e8e8" stroke="#222" stroke-width="1.2"/>
+    <text x="850" y="748">Tool</text>
+    <text x="50" y="791" text-anchor="middle" font-size="15">&#8635;</text>
+    <text x="80" y="790">Runs again until done</text>
+    <rect x="270" y="777" width="40" height="18" rx="4" fill="#eef5fb" stroke="#2e86c1" stroke-width="1.4" stroke-dasharray="6 3"/>
+    <text x="320" y="790">Optional step</text>
+    <rect x="510" y="777" width="40" height="18" rx="4" fill="#f5f5f5"/>
+    <text x="560" y="790">Group of steps</text>
+    <rect x="800" y="777" width="40" height="18" rx="9" fill="#eaf3de" stroke="#3b6d11" stroke-width="1.4"/>
+    <text x="850" y="790">Decomp-based project</text>
+    <rect x="31" y="814" width="36" height="18" rx="9" fill="#1f6feb"/><text x="49" y="827" text-anchor="middle" font-size="11" font-weight="bold" fill="#fff">3.2</text>
+    <text x="80" y="832">3.2 changes</text>
+  </g>
+  </g>
+</svg>

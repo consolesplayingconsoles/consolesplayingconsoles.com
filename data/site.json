@@ -1,0 +1,199 @@
+{
+  "url": "https://consolesplayingconsoles.com",
+  "name": "Consoles Playing Consoles",
+  "tagline": "Mods, translations, decompilations, tools and firmware for Sega consoles, by a self-labelled Retro Mad Engineer",
+  "author": {
+    "name": "Francesc",
+    "also": [
+      "cpc",
+      "consolesplayingconsoles"
+    ],
+    "job": "Software Engineer"
+  },
+  "socials": [
+    {
+      "id": "instagram",
+      "name": "Instagram",
+      "url": "https://www.instagram.com/consolesplayingconsoles/"
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "url": "https://youtube.com/@consolesplayingconsoles"
+    },
+    {
+      "id": "x",
+      "name": "X",
+      "url": "https://x.com/cpconsoles"
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "url": "https://www.reddit.com/user/fmontserrat/"
+    },
+    {
+      "id": "discord",
+      "name": "Discord",
+      "url": "https://discord.com/users/874305525456732200"
+    },
+    {
+      "id": "substack",
+      "name": "Substack",
+      "url": "https://consolesplayingconsoles.substack.com"
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "url": "https://github.com/consolesplayingconsoles"
+    },
+    {
+      "id": "dreamcasttalk",
+      "name": "Dreamcast-Talk",
+      "url": "https://dreamcast-talk.com/forum/memberlist.php?mode=viewprofile&u=22249"
+    },
+    {
+      "id": "romhacking",
+      "name": "romhacking.net",
+      "url": "https://www.romhacking.net/community/9495/"
+    },
+    {
+      "id": "retrogametalk",
+      "name": "RetroGameTalk",
+      "url": "https://retrogametalk.com/members/cpc.990758/"
+    },
+    {
+      "id": "email",
+      "name": "Email",
+      "mail": [
+        "cpc",
+        "consolesplayingconsoles.com"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "news",
+      "name": "News",
+      "title": "CPC News",
+      "kind": "news",
+      "tagline": "What's New: Mods, Translations and Decomps",
+      "back": "All News"
+    },
+    {
+      "id": "mods",
+      "name": "Mods",
+      "title": "CPC Game Mods",
+      "tagline": "Retro Game Mods, Patched in Your Browser From Your Own Games",
+      "repo": "consolesplayingconsoles/game-mods",
+      "checkout": "game-mods",
+      "filter": "console",
+      "features": "What It Does",
+      "notes": "Known Gaps",
+      "credits": "Credits",
+      "back": "All Mods"
+    },
+    {
+      "id": "translations",
+      "name": "Translations",
+      "title": "CPC Game Translations",
+      "tagline": "Fan Translations of Retro Games, for Your Own Copy of the Game",
+      "repo": "consolesplayingconsoles/game-translations",
+      "checkout": "game-translations",
+      "filter": "language",
+      "features": "What Is Translated",
+      "notes": "Known Issues",
+      "back": "All Translations"
+    },
+    {
+      "id": "decomps",
+      "name": "Decomps",
+      "title": "CPC Decompilations",
+      "kind": "projects",
+      "tagline": "Game Decompilations: No Game Code, Built From Your Own Disc",
+      "filter": "status",
+      "group": {
+        "by": "role",
+        "names": {
+          "authored": "Authored",
+          "contributed": "Contributed"
+        },
+        "parts": {
+          "by": "status",
+          "names": {
+            "Complete": "Complete",
+            "In Progress": "In Progress",
+            "Experiment": "Experiments"
+          }
+        }
+      },
+      "back": "All Decomps"
+    },
+    {
+      "id": "tools",
+      "name": "Tools",
+      "title": "CPC Tools",
+      "kind": "projects",
+      "tagline": "Tools for Decompiling, Exploring and Running Retro Games",
+      "group": {
+        "by": "role",
+        "names": {
+          "authored": "Authored",
+          "fork": "Custom Forks"
+        },
+        "about": {
+          "fork": "Projects forked to support decomps, mods and tools"
+        }
+      },
+      "back": "All Tools"
+    },
+    {
+      "id": "firmware",
+      "name": "Firmware",
+      "title": "CPC Firmware",
+      "kind": "projects",
+      "tagline": "Firmware for the Hardware Around the Consoles",
+      "pictures": true,
+      "group": {
+        "by": "role",
+        "names": {
+          "authored": "Authored",
+          "fork": "Custom Forks"
+        },
+        "about": {
+          "fork": "Projects forked to support decomps, mods and tools"
+        }
+      },
+      "back": "All Firmware"
+    },
+    {
+      "id": "about",
+      "name": "About Me",
+      "title": "Consoles Playing Consoles",
+      "kind": "about",
+      "text": [
+        "Hi, I'm Francesc, also known as cpc or *consolesplayingconsoles*. [On social media](https://www.instagram.com/consolesplayingconsoles/) I call myself a **Retro Mad Engineer**: a software engineer by trade, with old consoles as my hobby. Mad is the joke: my projects come from a mix of technical curiosity, nostalgia, a good laugh and friendly requests, and end up as things like [driving a Roomba with a Dreamcast pad](../firmware/roomba-rally/), [merging Dragon Ball and Sonic 16-bit games](../mods/wait-this-is-not-namek/), or [playing Crazy Taxi in a DOOM level](../decomps/crazy-taxi/).",
+        "## Sega-Focused",
+        "Most of my projects have to do with **Sega**, and more specifically with the **Mega Drive** and the **Dreamcast** I grew up with and still keep. The rest of the family shows up too, from the Master System to the NAOMI arcade board.",
+        "## Saturn and Pluto",
+        "The **Sega Saturn** is the one that started all this. I had wanted one since I was a kid, and I finally [imported one from Japan](https://substack.com/home/post/p-201008310). While it crossed the ocean I read about the [Sega Pluto](https://www.timeextension.com/news/2023/09/random-extremely-rare-sega-pluto-console-finally-returns-home-well-sort-of), a Saturn with networking built in that Sega made in the 90s. Only a handful were built, just two are known to still exist, and it never shipped.",
+        "By the time mine arrived I was building my own [Pluto](../tools/pluto/), a **dashboard that puts all my consoles on one network**. **Most of these projects began as something Pluto needed, or something Pluto made possible.**",
+        "## What I Do",
+        "What comes out is **mods and tools, for the games and for the consoles themselves**. Some change how a game plays, some translate games that never left Japan, and some [turn a finished game back into source code](../decomps/) that anyone can read, rebuild and change. Several of the mods are [patched right here in the browser](../mods/), from your own copy of the game. The [tools](../tools/) and [firmware](../firmware/) I built to get there are shared too, so the next project starts further ahead."
+      ],
+      "note": [
+        "## About AI",
+        "I use an **AI assistant for the heavy work**: reverse engineering, the bulk of the code, drafting messages, uploading video covers, tracking down bugs. Sometimes Claude is even inside my consoles, [debugging a Dreamcast over a serial cable](https://github.com/consolesplayingconsoles/dc-decomp-kickoff/blob/main/scripts/tools/9-runtime/serial_debug.py) or [controlling Lara Croft](https://www.youtube.com/watch?v=f_9KH6PqYwk) through video capture and a custom cable.",
+        "**The creative side stays with me.** I decide which projects to take on, which consoles to work with and which games to decompile, how the tools are designed and architected and where they go next, and what a mod should do. The physical wiring of the microcontrollers is mine too. I have given Claude access to the consoles, but no arms yet.",
+        "As a principal software engineer, these projects are also how I keep up with AI outside of work: exploring, experimenting and getting hands-on experience."
+      ],
+      "picture": {
+        "after": 1,
+        "src": "../pictures/sonic-tattoo.jpg",
+        "width": 480,
+        "height": 640,
+        "alt": "A Sonic the Hedgehog tattoo on Francesc's leg",
+        "caption": "My leg. Tattoo and photo by Alejandro Antunez ([@aleksan_tattoo](https://www.instagram.com/aleksan_tattoo))."
+      }
+    }
+  ]
+}

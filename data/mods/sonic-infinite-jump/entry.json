@@ -1,0 +1,22 @@
+{
+  "title": "Infinite Jump",
+  "game": "Sonic the Hedgehog",
+  "console": "Sega Mega Drive / Genesis",
+  "summary": "Tap jump in mid-air to relaunch, as many times as you like. A silly movement toy: everything else is stock Sonic 1.",
+  "features": [
+    "Jump again while airborne, with no limit."
+  ],
+  "tables": [],
+  "notes": [],
+  "reels": [],
+  "screenshots": "megadrive/Sonic The Hedgehog (USA, Europe)/sonic-infinite-jump",
+  "base": {
+    "name": "Sonic The Hedgehog (USA, Europe)",
+    "sha1": "6ddb7de1e17e7f6cdb88927bd906352030daa194"
+  },
+  "rom_name": "Sonic The Hedgehog [Infinite Jump by cpc {version}].bin",
+  "release": {
+    "tag_prefix": "sonic-the-hedgehog-usa-eu-bonus-mods-v",
+    "patch": "*Infinite_Jump*.bps"
+  }
+}

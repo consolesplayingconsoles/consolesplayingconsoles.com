@@ -1,0 +1,156 @@
+{
+  "title": "Crazy Skating",
+  "game": "Crazy Taxi",
+  "console": [
+    "Sega Dreamcast",
+    "Sega NAOMI"
+  ],
+  "summary": "Get out of the cab and cross the city on *Jet Set Radio*'s skates or *Sonic Adventure 2*'s board, with their own moves and sounds.",
+  "features": [
+    "Switch between walking, skates and the board with one button.",
+    "Grind fences, low walls and ledges all over the city.",
+    "Ride along walls, and jump off them.",
+    "Do tricks: jump at high speed, or take off from a slope or a ramp truck.",
+    "On skates, hold on to the back of a moving car and get towed.",
+    "Land on a car's roof and ride on it.",
+    "Ride the board on the sea.",
+    "Play it in Arcade, Original and Crazy Box.",
+    "Step out of the cab and walk, run and jump.",
+    "Hail your taxi if you lost it.",
+    "Take over any traffic car.",
+    "Ride the cable cars in the Arcade city, and turn them on the turntable at the end of a line.",
+    "Drive the trains in the Original city.",
+    "Pick where you start: the usual place or one of five others in each city.",
+    "Turn the cabbie's and the customers' voices off: VOICES in the pause menu.",
+    "No time limit: a NO TIME LIMIT entry on the rules screen, next to 3, 5 and 10 minutes."
+  ],
+  "tables": [
+    {
+      "title": "Controls",
+      "footnote": "¹ On NAOMI, d-pad right hails your taxi, to preserve the default JVS behaviour: up and down are Crazy Taxi's gear lever.",
+      "head": [
+        "Button",
+        "On Foot",
+        "On Skates or Board",
+        "In a Car or Cable Car",
+        "In a Train"
+      ],
+      "rows": [
+        [
+          "Stick",
+          "Walk",
+          "Skate; pull back to brake",
+          "Steer, turntable",
+          ""
+        ],
+        [
+          "R",
+          "",
+          "Dash",
+          "Accelerate",
+          "Accelerate"
+        ],
+        [
+          "L",
+          "",
+          "",
+          "Brake",
+          "Brake"
+        ],
+        [
+          "A",
+          "Jump",
+          "Jump, trick at high speed",
+          "Reverse",
+          ""
+        ],
+        [
+          "B",
+          "Run",
+          "Dash",
+          "Drive",
+          ""
+        ],
+        [
+          "X",
+          "Change: on foot, skates, board",
+          "Change: on foot, skates, board",
+          "",
+          ""
+        ],
+        [
+          "Y",
+          "Get in",
+          "Get in",
+          "Get out",
+          "Get out"
+        ],
+        [
+          "D-pad up¹",
+          "Hail your taxi",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "title": "Moves",
+      "head": [
+        "Move",
+        "How"
+      ],
+      "rows": [
+        [
+          "Grind",
+          "Land on a fence or a low wall."
+        ],
+        [
+          "Wall ride",
+          "Jump and slide along a wall."
+        ],
+        [
+          "Car grab",
+          "On skates, roll up slowly behind a car. Steer away or jump to let go."
+        ]
+      ]
+    }
+  ],
+  "notes": [],
+  "reels": [
+    {
+      "label": "Crazy Taxi Decompiled! Part 7",
+      "url": "https://www.instagram.com/reel/DgqTURYB_xl/",
+      "cover": "cover_ct7.jpg"
+    },
+    {
+      "label": "Crazy Taxi Decompiled! Part 8",
+      "url": "https://www.instagram.com/reel/Dgw6IQpRUIl/",
+      "cover": "cover_ct8.jpg"
+    },
+    {
+      "label": "Crazy Taxi Decompiled! Part 9",
+      "url": "https://www.instagram.com/reel/Dg22KSqxnXN/",
+      "cover": "cover_ct9.jpg"
+    }
+  ],
+  "screenshots": "dreamcast/Crazy Taxi (Europe) (En,Ja)/crazy-skating",
+  "release": {
+    "tag_prefix": "crazy-taxi-europe-crazy-skating-v",
+    "patches": [
+      {
+        "label": "Patch the Disc",
+        "console": "Sega Dreamcast",
+        "patch": "Crazy.Taxi.Europe.*.bps",
+        "manifest": "manifest.js"
+      },
+      {
+        "label": "Patch the Cart",
+        "console": "Sega NAOMI",
+        "patch": "CrazyTaxi.*.bps",
+        "manifest": "manifest-naomi.js"
+      }
+    ]
+  },
+  "card": "crazy_skating_5.png"
+}

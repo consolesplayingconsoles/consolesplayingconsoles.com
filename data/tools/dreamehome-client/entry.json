@@ -1,0 +1,23 @@
+{
+  "title": "Dreamehome Client",
+  "repo": "consolesplayingconsoles/dreamehome-client",
+  "role": "authored",
+  "tags": [
+    "Dreame"
+  ],
+  "summary": "A small, UI-agnostic Python client for the DreameHome cloud, for Dreame vacuums that live only in the Dreame Home app (not Mi Home), expose no local miio token, and are too new for the existing Home Assistant integration.",
+  "reels": [
+    {
+      "label": "Claude AI Plays Tomb Raider on a Real Dreamcast for the First Time and Sucks at It",
+      "url": "https://www.youtube.com/watch?v=f_9KH6PqYwk"
+    },
+    {
+      "label": "My Robot Vacuum Is Playing Dreamcast Over Wi-Fi",
+      "url": "https://www.youtube.com/watch?v=75iO_KOptL0"
+    },
+    {
+      "label": "Gotta Go Slow: Videogames Controlled by a Robot Vacuum",
+      "url": "https://www.youtube.com/watch?v=H2xlOL1dryg"
+    }
+  ]
+}

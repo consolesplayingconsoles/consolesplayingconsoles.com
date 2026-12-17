@@ -1,0 +1,70 @@
+{
+  "title": "Comecocos",
+  "game": "Crazy Taxi",
+  "console": "Sega Dreamcast",
+  "summary": "Pac-Man takes the wheel, the city is his maze, and the ghosts are your customers.",
+  "features": [
+    "A full maze in place of the city.",
+    "Pac-Man is the driver.",
+    "The customers are ghosts, in four colours.",
+    "Take the side tunnel to come out on the other side of the maze.",
+    "Three cameras: the game's own, a tilted view from above and a steeper one.",
+    "12 customers, in different places on every run.",
+    "No cabbie's or customers' voices.",
+    "No time limit: a NO TIME LIMIT entry on the rules screen, next to 3, 5 and 10 minutes."
+  ],
+  "tables": [
+    {
+      "title": "Controls",
+      "head": [
+        "Button",
+        "In the Taxi"
+      ],
+      "rows": [
+        [
+          "Stick",
+          "Steer"
+        ],
+        [
+          "R",
+          "Accelerate"
+        ],
+        [
+          "L",
+          "Brake"
+        ],
+        [
+          "A",
+          "Reverse"
+        ],
+        [
+          "B",
+          "Drive"
+        ],
+        [
+          "Y",
+          "Change camera"
+        ]
+      ]
+    }
+  ],
+  "notes": [],
+  "credits": [
+    "Maze and driver: [Pac-Man Level (Namco) (NES)](https://sketchfab.com/3d-models/pac-man-level-namco-nes-48b1251436b04c14951f9f614503099f) by [Alfking49](https://sketchfab.com/alfking49), [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/), adapted.",
+    "Ghosts: [Pacman Ghost](https://sketchfab.com/3d-models/pacman-ghost-a1c987366ca54b098ca24adfe374aa44) by [elina_ailurophile](https://sketchfab.com/elina_ailurophile), [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/), adapted."
+  ],
+  "reels": [
+    {
+      "label": "Crazy Taxi Decompiled! Part 6",
+      "url": "https://www.instagram.com/reel/Dfy8q-7RTQ7/",
+      "cover": "cover_ct6.jpg"
+    }
+  ],
+  "screenshots": "dreamcast/Crazy Taxi (Europe) (En,Ja)/comecocos",
+  "release": {
+    "tag_prefix": "crazy-taxi-europe-comecocos-v",
+    "patch": "*.bps",
+    "manifest": "manifest.js"
+  },
+  "card": "comecocos_1.png"
+}

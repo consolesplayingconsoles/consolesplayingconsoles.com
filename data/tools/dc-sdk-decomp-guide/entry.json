@@ -1,0 +1,9 @@
+{
+  "title": "DC SDK Decomp Guide",
+  "repo": "consolesplayingconsoles/dc-sdk-decomp-guide",
+  "role": "authored",
+  "tags": [
+    "Dreamcast"
+  ],
+  "summary": "An index of work on Dreamcast SDK code, with a guide your AI agent follows to use it in a decomp. A big share of any game is SDK code: in Crazy Taxi, 64% of the functions.\n\nIt lists decomp projects and their compilers, SDK releases by date and name, and port stubs by platform. The work stays with its authors."
+}

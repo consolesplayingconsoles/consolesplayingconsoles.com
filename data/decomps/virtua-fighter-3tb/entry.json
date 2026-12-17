@@ -1,0 +1,10 @@
+{
+  "title": "Virtua Fighter 3tb",
+  "repo": "celsowm/vf3-decomp",
+  "role": "contributed",
+  "status": "Experiment",
+  "tags": [
+    "Dreamcast"
+  ],
+  "description": "SDK function names for an existing decompilation."
+}

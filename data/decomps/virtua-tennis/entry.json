@@ -1,0 +1,22 @@
+{
+  "title": "Virtua Tennis",
+  "repo": "consolesplayingconsoles/virtua-tennis-decomp",
+  "role": "authored",
+  "status": "Complete",
+  "tags": [
+    "Dreamcast"
+  ],
+  "reels": [
+    {
+      "label": "Virtua Tennis Decompiled! Part 1",
+      "url": "https://www.instagram.com/reel/DfslfliRsVX/",
+      "cover": "cover_vt1.jpg"
+    }
+  ],
+  "links": [
+    {
+      "label": "Built With DC Decomp Kickoff",
+      "url": "../tools/dc-decomp-kickoff/"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "title": "GP2040-CE",
+  "repo": "consolesplayingconsoles/GP2040-CE",
+  "role": "fork",
+  "tags": [
+    "RP2040"
+  ],
+  "description": "Adds a gamepad driven by a host over UART, switching input mode at runtime, and a mouse driver.",
+  "reels": [
+    {
+      "label": "Mega Drive Pac-Man Controlled by Nokia",
+      "url": "https://www.instagram.com/p/DcrQarIRIv4/",
+      "cover": "cover_pacman.jpg"
+    },
+    {
+      "label": "Make a Dreamcast Gun Out of Your Wiimote",
+      "url": "https://www.instagram.com/reel/Df-KJ9tR-bN/",
+      "cover": "cover_gun.jpg"
+    },
+    {
+      "label": "Claude AI Plays Tomb Raider on a Real Dreamcast for the First Time and Sucks at It",
+      "url": "https://www.youtube.com/watch?v=f_9KH6PqYwk"
+    },
+    {
+      "label": "My Robot Vacuum Is Playing Dreamcast Over Wi-Fi",
+      "url": "https://www.youtube.com/watch?v=75iO_KOptL0"
+    },
+    {
+      "label": "Gotta Go Slow: Videogames Controlled by a Robot Vacuum",
+      "url": "https://www.youtube.com/watch?v=H2xlOL1dryg"
+    }
+  ]
+}

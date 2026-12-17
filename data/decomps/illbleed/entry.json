@@ -1,0 +1,16 @@
+{
+  "title": "Illbleed",
+  "repo": "consolesplayingconsoles/illbleed-decomp",
+  "role": "authored",
+  "status": "Experiment",
+  "tags": [
+    "Dreamcast"
+  ],
+  "summary": "Not an active decomp, but a second proof of concept that a Dreamcast game can be rebuilt from source with a translation in it. No game code: builds from your own disc.",
+  "links": [
+    {
+      "label": "Built With DC Decomp Kickoff",
+      "url": "../tools/dc-decomp-kickoff/"
+    }
+  ]
+}

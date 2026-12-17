@@ -1,0 +1,30 @@
+{
+  "title": "Crazy Taxi (Arcade)",
+  "repo": "consolesplayingconsoles/crazy-taxi-naomi-decomp",
+  "role": "authored",
+  "status": "Complete",
+  "tags": [
+    "NAOMI"
+  ],
+  "badges": [
+    "Mod Sources"
+  ],
+  "summary": "A decompilation of the arcade Crazy Taxi based on the [Dreamcast Crazy Taxi decomp](https://github.com/consolesplayingconsoles/crazy-taxi-decomp), with example mods. No game code: builds from your own cart.",
+  "reels": [
+    {
+      "label": "Crazy Taxi Decompiled! Part 9",
+      "url": "https://www.instagram.com/reel/Dg22KSqxnXN/",
+      "cover": "cover_ct9.jpg"
+    },
+    {
+      "label": "Crazy Taxi Decompiled on Dreamcast and NAOMI Arcade. Which One Looks Better?",
+      "url": "https://www.youtube.com/shorts/i7tVCeNj6zQ"
+    }
+  ],
+  "links": [
+    {
+      "label": "Based on the Crazy Taxi Decomp",
+      "url": "../decomps/crazy-taxi/"
+    }
+  ]
+}

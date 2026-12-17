@@ -1,0 +1,26 @@
+{
+  "title": "Emerson IR Blaster",
+  "repo": "consolesplayingconsoles/emerson-ir-blaster",
+  "role": "authored",
+  "tags": [
+    "ESP32"
+  ],
+  "summary": "MicroPython infrared transmitter for the ESP32, used to control CRT televisions without their original remotes.\n\nIt holds the IR protocol, the AV input code (432) and the command map for the Emerson TV-14096, which has no remote, and also covers Sony Trinitron SIRC.",
+  "shots": [
+    "docs/photos/build-top.webp",
+    "docs/photos/build-side.webp"
+  ],
+  "figures": [
+    {
+      "path": "docs/schematic.svg",
+      "alt": "Wiring schematic"
+    }
+  ],
+  "reels": [
+    {
+      "label": "Lost the Remote and Made a New One",
+      "url": "https://www.instagram.com/reel/DfmRFXWxy7w/",
+      "cover": "cover_remote.jpg"
+    }
+  ]
+}
